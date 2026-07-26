@@ -1,16 +1,21 @@
-## Hi there 👋
+# Привет! Я Антон 👋
 
-<!--
-**XmasFoxy/XmasFoxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Бэкграунд: кибербезопасность → 🚀 Фронтенд-разработчик
 
-Here are some ideas to get you started:
+### Что я умею уже сейчас:
+- 🎨 Вёрстка макетов из Figma (Pixel Perfect, адаптив)
+- ⚡ Ванильный JS (интерактив, fetch, работа с DOM)
+- ⚛️ Начальный уровень React (компоненты, props, useState)
+- 🛠️ Git, Vite, деплой на GitHub Pages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Мои готовые проекты:
+1. [Новогодние подарки](https://rolling-scopes-school.github.io/xmasfoxy-JSFEPRESCHOOL2026Q1/gifts.html) — адаптивный лендинг
+2. [Приют для животных](https://xmasfoxy.github.io/shelter/index.html) — интерактивный одностраничник
+
+### Сейчас изучаю:
+- React Router, хуки, состояние
+
+### Почему стоит взять меня?
+Я умею быстро гуглить, не боюсь чужого кода, довожу вёрстку до идеала, а навыки из кибербезопасности помогут мне писать более защищённый фронтенд.
+
+📫 Связаться: [Почта](mailto:royalhsik@gmail.com) | [Телеграм](https://t.me/Xmas_Fox)
