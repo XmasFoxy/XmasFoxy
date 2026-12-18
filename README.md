@@ -1,6 +1,6 @@
 **EN** · [RU](https://github.com/XmasFoxy/XmasFoxy/blob/main/README.ru.md)
 
-# Hi, I’m Anton 👋
+# Hi, I’m Anthony 👋
 
 🔐 Cybersecurity background → 🚀 Frontend developer
 
