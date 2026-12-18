@@ -1,25 +1,28 @@
-# Привет! Я Антон 👋
+**EN** · [RU](https://github.com/XmasFoxy/XmasFoxy/blob/main/README.ru.md)
 
-🔐 Бэкграунд: кибербезопасность → 🚀 Фронтенд-разработчик
+# Hi, I’m Anton 👋
 
-### Что я умею уже сейчас:
-- 🎨 **Вёрстка:** Figma → адаптивный интерфейс; семантический HTML, CSS, БЭМ, Tailwind CSS, доступность.
-- ⚡ **JavaScript и TypeScript:** работа с DOM и Web Storage, асинхронный код, типизация компонентов и данных API.
-- ⚛️ **React и Next.js:** компоненты и хуки, многостраничные SPA на React Router и TanStack Router, App Router и серверный рендеринг (SSR) в Next.js.
-- 🧩 **Управление состоянием:** Redux Toolkit и Zustand для состояния интерфейса; RTK Query и TanStack Query для запросов и кеширования данных.
-- 🔌 **API и данные:** REST API, GraphQL с Apollo Client, чтение и обновление данных в Cloud Firestore.
-- 🔑 **Авторизация:** вход и выход через Firebase Authentication, отслеживание состояния входа и работа с личным кабинетом.
-- 🧪 **Тестирование:** unit-тесты на Vitest и React Testing Library.
-- 🛠️ **Инструменты:** Git, Webpack и Vite; деплой на GitHub Pages и Vercel.
+🔐 Cybersecurity background → 🚀 Frontend developer
 
-### Мои готовые проекты:
-1. [Новогодние подарки](https://rolling-scopes-school.github.io/xmasfoxy-JSFEPRESCHOOL2026Q1/gifts.html) — адаптивный лендинг
-2. [Приют для животных](https://xmasfoxy.github.io/shelter/index.html) — интерактивный одностраничник
-3. [Super Store](https://xmasfoxy.github.io/react-js-practice/) — каталог DummyJSON, корзина и личный кабинет. [Код](https://github.com/XmasFoxy/react-js-practice)
-4. [Cuisine Ice Cream](https://react-ts-practice-nine.vercel.app/) — каталог с фильтрами, избранным и оценками. [Код](https://github.com/XmasFoxy/React-TS-Practice)
-5. **CV Builder** — каталог сотрудников, редактирование, предпросмотр и экспорт резюме в PDF. [Код и инструкция запуска](https://github.com/XmasFoxy/cv-builder-frontend)
+### What I work with
+- 🎨 **UI development:** responsive interfaces from Figma designs, semantic HTML, CSS, BEM, Tailwind CSS, and accessibility.
+- ⚡ **JavaScript and TypeScript:** DOM and Web Storage, asynchronous code, and types for components and API data.
+- ⚛️ **React and Next.js:** components and hooks, SPAs with multiple routes using React Router and TanStack Router, and server-side rendering (SSR) with the Next.js App Router.
+- 🧩 **State management:** Redux Toolkit and Zustand for UI state; RTK Query and TanStack Query for fetching and caching data.
+- 🔌 **APIs and data:** REST APIs, GraphQL with Apollo Client, and reading and updating data in Cloud Firestore.
+- 🔑 **Authentication:** sign-in and sign-out with Firebase Authentication, auth state tracking, and account pages.
+- 🧪 **Testing:** unit tests with Vitest and React Testing Library.
+- 🛠️ **Tooling:** Git, Webpack, and Vite; deployment to GitHub Pages and Vercel.
+- 🌐 **Languages:** English (B1).
 
-### Почему стоит взять меня?
-Я умею быстро гуглить, не боюсь чужого кода, довожу вёрстку до идеала, а навыки из кибербезопасности помогут мне писать более защищённый фронтенд.
+### Projects
+1. [Holiday Gifts](https://rolling-scopes-school.github.io/xmasfoxy-JSFEPRESCHOOL2026Q1/gifts.html): responsive landing page.
+2. [Animal Shelter](https://xmasfoxy.github.io/shelter/index.html): interactive single-page site.
+3. [Super Store](https://xmasfoxy.github.io/react-js-practice/): product catalog powered by DummyJSON, shopping cart, and account pages. [Source code](https://github.com/XmasFoxy/react-js-practice)
+4. [Cuisine Ice Cream](https://react-ts-practice-nine.vercel.app/): product catalog with filters, favorites, and ratings. [Source code](https://github.com/XmasFoxy/React-TS-Practice)
+5. **CV Builder:** employee directory, résumé editing, preview, and PDF export. [Source code and setup](https://github.com/XmasFoxy/cv-builder-frontend)
 
-📫 Связаться: [Почта](mailto:royalhsik@gmail.com) | [Телеграм](https://t.me/Xmas_Fox)
+### How I work
+I find answers quickly, work comfortably in unfamiliar codebases, and pay attention to UI details. My cybersecurity background informs how I build frontend applications.
+
+📫 Contact: [Email](mailto:royalhsik@gmail.com) | [Telegram](https://t.me/Xmas_Fox)
